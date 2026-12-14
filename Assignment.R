@@ -23,6 +23,7 @@ boxplot(data$popularity)
 #both median and whiskers are almost equal in valence
 boxplot(data$valence)
 
+#scatterplot
 plot(data$duration_ms,data$loudness)
 
 a <- data%>%
